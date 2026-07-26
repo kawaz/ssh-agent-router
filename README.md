@@ -1,5 +1,7 @@
 # ssh-agent-router
 
+> **⚠️ This project is no longer maintained.** Successor: [authsock-warden](https://github.com/kawaz/authsock-warden) (in active daily use) — agent proxy with key filtering and process-aware access control. [cache-warden](https://github.com/kawaz/cache-warden) — a secure secret cache core with an SSH agent adapter — is planned as its eventual successor.
+
 A program that creates multiple SSH authentication sockets with usage restrictions from a single upstream SSH agent. This allows you to control which SSH keys are available to different applications or contexts.
 
 ## Quick Start
